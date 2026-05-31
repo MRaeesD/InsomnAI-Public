@@ -1,0 +1,13 @@
+premise,hypothesis,label,idx
+The cat sat on the mat.,The cat did not sit on the mat.,-1,0
+The cat did not sit on the mat.,The cat sat on the mat.,-1,1
+"When you've got no snow, it's really hard to learn a snow sport so we looked at all the different ways I could mimic being on snow without actually being on snow.","When you've got snow, it's really hard to learn a snow sport so we looked at all the different ways I could mimic being on snow without actually being on snow.",-1,2
+"When you've got snow, it's really hard to learn a snow sport so we looked at all the different ways I could mimic being on snow without actually being on snow.","When you've got no snow, it's really hard to learn a snow sport so we looked at all the different ways I could mimic being on snow without actually being on snow.",-1,3
+"Out of the box, Ouya supports media apps such as Twitch.tv and XBMC media player.","Out of the box, Ouya doesn't support media apps such as Twitch.tv and XBMC media player.",-1,4
+"Out of the box, Ouya doesn't support media apps such as Twitch.tv and XBMC media player.","Out of the box, Ouya supports media apps such as Twitch.tv and XBMC media player.",-1,5
+"Out of the box, Ouya supports media apps such as Twitch.tv and XBMC media player.","Out of the box, Ouya supports Twitch.tv and XBMC media player.",-1,6
+"Out of the box, Ouya supports Twitch.tv and XBMC media player.","Out of the box, Ouya supports media apps such as Twitch.tv and XBMC media player.",-1,7
+"Considering this definition, it is surprising to find frequent use of sarcastic language in opinionated user generated content.","Considering this definition, it is not surprising to find frequent use of sarcastic language in opinionated user generated content.",-1,8
+"Considering this definition, it is not surprising to find frequent use of sarcastic language in opinionated user generated content.","Considering this definition, it is surprising to find frequent use of sarcastic language in opinionated user generated content.",-1,9
+The new gaming console is affordable.,The new gaming console is unaffordable.,-1,10
+The new gaming console is unaffordable.,The new gaming console is affordable.,-1,11
